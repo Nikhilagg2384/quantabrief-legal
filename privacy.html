@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — QuantaBrief Local Uploader</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #040712;
+      --card: #0b1224;
+      --border: #1e3a5f;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 50% 0%, #0d1b3e 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem 2.25rem;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; color: var(--accent); }
+    h2 { margin-top: 1.6rem; font-size: 1.15rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">@QuantaBrief • Private Single-Owner Tool</span>
+    <h1>Privacy Policy — QuantaBrief Local Uploader</h1>
+    <p><strong>Effective Date:</strong> December 2026</p>
+
+    <p>
+      <strong>QuantaBrief Local Uploader</strong> is a private, single-owner personal automation tool
+      operated exclusively for the <strong>@QuantaBrief</strong> YouTube channel. It is not a public
+      multi-tenant service and does not accept registrations or third-party users.
+    </p>
+
+    <h2>1. Zero Third-Party User Data Collection</h2>
+    <ul>
+      <li>This tool does <strong>not</strong> collect, store, process, sell, or share any personal data from third-party users or website visitors.</li>
+      <li>This static page sets zero cookies, runs zero analytics scripts, and performs zero tracking.</li>
+    </ul>
+
+    <h2>2. Google &amp; YouTube OAuth Scope Usage</h2>
+    <p>
+      QuantaBrief Local Uploader authenticates solely with the channel owner's own Google account using
+      the following OAuth 2.0 scopes strictly for managing <strong>@QuantaBrief</strong>:
+    </p>
+    <ul>
+      <li><code>youtube.upload</code> — Upload locally rendered YouTube Shorts as private scheduled drafts.</li>
+      <li><code>youtube.readonly</code> — Verify uploaded video duration and privacy status after upload.</li>
+      <li><code>yt-analytics.readonly</code> — Read channel-owned performance metrics (views, engaged views, retention) locally to balance content pillars.</li>
+    </ul>
+
+    <h2>3. Local Credential &amp; Data Storage</h2>
+    <p>
+      OAuth tokens and channel metadata remain strictly on the owner's local workstation (or private
+      encrypted repository secrets during scheduled automation runs) and are never exposed publicly or
+      transmitted to third parties.
+    </p>
+
+    <h2>4. Google API Services User Data Policy</h2>
+    <p>
+      QuantaBrief Local Uploader's use of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. Access may be revoked at any time from the owner's
+      Google Account Security settings.
+    </p>
+
+    <footer>
+      <a href="./terms.html">Terms of Use</a> &bull; QuantaBrief (@QuantaBrief)
+    </footer>
+  </main>
+</body>
+</html>
